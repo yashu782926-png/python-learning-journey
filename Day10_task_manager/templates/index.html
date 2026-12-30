@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, initial-scale=1.0">
+    <title>My Daily Planner</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Daily Planner</h1>
+        <p>Plan your day. Make it count!</p>
+
+        <div class="task-input">
+            <input type="text" id="taskInput"
+                   placeholder="Enter your task...">
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <div class="dashboard">
+
+            <div class="task-card">
+                <h2>All Tasks</h2>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="task-card">
+                <h2>Pending Tasks</h2>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="task-card">
+                <h2>Completed Tasks</h2>
+                <p id="completedTasks">0</p>
+            </div>
+
+        </div>
+
+        <div class="task-list">
+            <h2>My Tasks</h2>
+            <div id="taskList"></div>
+        </div>
+
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
